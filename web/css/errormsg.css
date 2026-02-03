@@ -1,0 +1,152 @@
+/* 
+    Document   : errormsg
+    Created on : 10 Nov, 2015, 11:29:58 PM
+    Author     : Asus
+    Description:
+        Purpose of the stylesheet follows.
+*/
+.errormsgsmall{
+    /*width:100px;*/
+    border-radius: 8px 8px 8px 8px;
+    -moz-border-radius: 13px 13px 13px 13px;
+    -webkit-border: 13px 13px 13px 13px;
+    padding-top:10px;
+    padding-left:5px;
+    padding-right:5px;
+    width:auto;
+    height:auto;
+    min-height:30px;
+    margin-top:-50px;
+    margin-left:80px;
+    color:red;
+    background: rgb(255, 243, 243); 
+    background: rgba(255, 255, 255, 0.7);
+    position: absolute; 
+    font-weight: bolder;
+    /*font-size:12px;*/
+    display:block;
+    vertical-align: middle;
+    font-size:12px;
+    border: solid 1px #0c7fb0;
+}
+.errormsgmedium{
+    /*width:100px;*/
+    border-radius: 13px 13px 13px 13px;
+    -moz-border-radius: 13px 13px 13px 13px;
+    -webkit-border: 13px 13px 13px 13px;
+    padding-top:10px;
+    padding-left:5px;
+    padding-right:5px;
+    width:auto;
+    height:auto;
+    min-height:30px;
+    margin-top:-50px;
+    margin-left:80px;
+    color:red;
+    background: rgb(255, 243, 243); 
+    background: rgba(255, 255, 255, 0.7);
+    position: absolute; 
+    font-weight: bolder;
+    display:block;
+    vertical-align: middle;
+    font-size:12px;
+    border: solid 1px #0c7fb0;
+}
+.errormsg{
+    border-radius: 8px 8px 8px 8px;
+    -moz-border-radius: 13px 13px 13px 13px;
+    -webkit-border: 13px 13px 13px 13px;
+    padding-top:10px;
+    padding-left:5px;
+    padding-right:5px;
+    width:auto;
+    height:auto;
+    min-height:30px;
+    margin-top:-50px;
+    margin-left:30px;
+    color:red;
+    background: rgb(255, 243, 243); 
+    background: rgba(255, 255, 255, 0.7);
+    position: absolute; 
+    font-weight: bolder;
+    display:block;
+    vertical-align: middle;
+    font-size:12px;
+    border: solid 1px #0c7fb0;
+}
+.errormsgpopup{
+    padding-top:10px;
+    padding-left:5px;
+    padding-right:5px;
+    border: solid 1px #0c7fb0;
+    width:auto;
+    height:25px; 
+    margin-left:15px;
+    margin-top:-38px;
+    background: rgb(255, 243, 243); 
+    background: rgba(255, 243, 243, 0.7);
+    border-radius: 8px 8px 8px 8px;
+    -moz-border-radius: 13px 13px 13px 13px;
+    -webkit-border: 13px 13px 13px 13px;
+    position: absolute; 
+    font-weight: bolder;
+    font-size:10px;
+    color:red;
+    display:block;
+    vertical-align: middle;
+}
+.errormsgpopup2{
+    padding-top:30px;
+    padding-left:25px;
+    padding-right:15px;
+    border: solid 1px #0c7fb0;
+    width:250px;
+    height:50px; 
+    margin-left:15px;
+    margin-top:-38px;
+    background: rgb(255, 243, 243); 
+    background: rgba(255, 243, 243, 0.7);
+    border-radius: 8px 8px 8px 8px;
+    -moz-border-radius: 13px 13px 13px 13px;
+    -webkit-border: 13px 13px 13px 13px;
+    position: absolute; 
+    font-weight: bolder;
+    font-size:16px;
+    color:red;
+    display:block;
+}
+.errormsg:before{
+    position: absolute;  
+    content: "";
+    width: 0; 
+    height: 0; 
+    left: 5px;
+    margin-top: 31px;
+    border-left:10px solid transparent;
+    border-right:10px solid transparent;
+    border-top:10px solid #0c7fb0;
+
+}
+.errormsgsmall:before {
+    position: absolute;  
+    content: "";
+    width: 0; 
+    height: 0; 
+    left: 5px;
+    margin-top: 31px;
+    border-left:10px solid transparent;
+    border-right:10px solid transparent;
+    border-top:10px solid #0c7fb0;
+}
+.errormsgmedium:before{
+    position: absolute;  
+    content: "";
+    width: 0; 
+    height: 0; 
+    left: 10px;
+    margin-top: 31px;
+    border-left:10px solid transparent;
+    border-right:10px solid transparent;
+    border-top:10px solid #0c7fb0;
+}
+

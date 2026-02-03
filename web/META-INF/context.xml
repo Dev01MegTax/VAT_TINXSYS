@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context antiJARLocking="true" path="/VAT_TINXSYS">
+  <Resource acquireIncrement="5" auth="Container" closeConnectionWatch="true" driverClassName="org.postgresql.Driver" factory="com.jolbox.bonecp.BoneCPDataSource" idleConnectionTestPeriodInMinutes="1" idleMaxAgeInMinutes="60" jdbcUrl="jdbc:postgresql://localhost:5432/MegVat" maxConnectionsPerPartition="10" minConnectionsPerPartition="5" name="jdbc/mypostgre" partitionCount="4" password="vat" releaseHelperThreads="0" socketTimeout="3" statementsCacheSize="0" type="com.jolbox.bonecp.BoneCPDataSource" username="vat"/>
+</Context>

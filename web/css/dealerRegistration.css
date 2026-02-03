@@ -1,0 +1,136 @@
+/* 
+    Document   : dealerRegistration
+    Created on : Feb 23, 2012, 11:54:32 PM
+    Author     : Rajib
+    Description:
+        Purpose of the stylesheet follows.
+*/
+#signupwrap {
+  text-align: left;
+  padding: 20px 10px 20px 30px;
+  clear: both;
+}
+#signupbox {
+  width: 80%;
+  text-align: center;
+  margin: 0em auto;
+  padding-left: 10%;
+  padding-right: 10%;
+}
+#signupform .field {
+  padding-bottom: 3px;
+  white-space: nowrap;
+  width: 250px;
+}
+.label
+{
+    
+}
+
+.field input
+{
+    padding: 3px;
+    height: 16px;
+    background: url("../img/white-grad.png") repeat-x scroll left top transparent;
+    border: 1px inset #CCCCCC;
+    border-radius: 3px 3px 3px 3px;
+    -moz-border-radius:3px 3px 3px 3px;
+    -webkit-border-radius:3px 3px 3px 3px;	
+   
+}
+
+.field select
+{
+    padding: 3px 5px 3px 10px;
+    background: url("../img/white-grad.png") repeat-x scroll left top transparent;
+    border: 1px inset #CCCCCC;
+    border-radius: 3px 3px 3px 3px;
+    -moz-border-radius:3px 3px 3px 3px;
+    -webkit-border-radius:3px 3px 3px 3px;
+}
+.signUpButton
+{
+    width:70px;
+    height: 25px;
+    font-family: Georgia;
+    color: #000;
+    font-size: 13px;
+    padding: 3px;
+    text-decoration: none;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;  
+    border: outset #003366 1px;
+    cursor: pointer;
+    
+}
+.signUpButton:hover
+{
+    background: -webkit-gradient(linear, 0 0, 0 100%, from(#42aaff), to(#003366));
+    background: -moz-linear-gradient(top, #42aaff, #003366);
+}
+
+#signupform .status {
+  padding-top: 8px;
+  padding-left: 0px;
+  vertical-align: top;
+  width: 300px;
+  color: red;
+  font-size: 1em;
+  text-align: left;
+  
+}
+
+#signupform fieldset
+{
+    padding:10px 10px 10px 20px;
+    border-color:#999;
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 5px; 
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    
+    
+}
+#signupform .label
+{
+   width: 150px;    
+}
+
+table
+{
+    width: 98%;
+    padding: 0px;
+}
+
+sup
+{
+    font-size: 1.1em;
+    color: red;
+    
+}
+
+.loading
+{
+     background-image: url("../img/loading.gif");
+     background-position: right;
+     background-repeat: no-repeat;    
+}
+
+#ajaxLoad {
+     visibility: hidden;
+     position: absolute;
+     background-color: transparent;
+     border-style: none;
+     background-image: url("../img/Loader.gif");
+     background-position: right;
+     background-repeat: no-repeat;
+     background-size: 100% 100%;
+     
+}
+
+
+root { 
+    display: block;
+}
+

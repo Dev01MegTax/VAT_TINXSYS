@@ -1,0 +1,181 @@
+
+body
+{
+    /*background: url("images/background.gif") repeat-x scroll left top #EAEAEA;*/
+/*    background-repeat: repeat;*/
+    width: 99%;
+    font-size: 13px;
+    background-color: #EAEAEA;
+}
+
+#reg_dtls tbody:before {
+    content: "-";
+    display: block;
+    line-height: 5px;
+    color: transparent;
+}
+
+#container
+{
+    /*display: inline-flex;*/
+    width: 1500px;
+    display: block;
+    margin-top: 6px;
+    text-align : left ;
+    margin-left : auto ;
+    margin-right : auto ;
+}
+#content
+{
+    width: 1500px;
+    /*text-align: left;*/
+    padding-top:  8px;
+    
+    min-height: 380px;
+    background-color: white;
+    /*border:#215d77 solid 1px;*/
+/*    border-radius: 5px; 
+    -moz-border-radius: 5px; 
+    -webkit-border-radius: 5px;
+    -webkit-background-size: 100% 100%;
+    -moz-background-size: 100% 100%;*/
+}
+
+/*#innercontent 
+{
+  width: 900px;
+  text-align: left;
+  margin: 0em auto;
+  padding-left: 10px;
+  padding-right: 10px;
+}*/
+
+#innercontent 
+{
+  /*width: 90%;*/
+  text-align: left;
+  margin: 0em auto;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+#header
+{
+/*    background: url("images/header.jpg") no-repeat scroll left top #EAEAEA;*/
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    height: 100px;
+    position: relative;
+    margin: 0px;
+    font-size: 16px;
+    color: #ffffff;
+    background-color:  #0c2b5b;
+}
+
+#header h1
+{
+    margin-top: 25px;
+    margin-left: 100px;
+    position:absolute;
+    font-family:  monospace,sans-serif,"Trebuchet MS";
+    /*font-family: monospace,sans-serif,"Algerian";*/
+    font-size: 20px;
+    color: #EAEAEA;
+}
+
+#footer
+{
+    height:auto;
+    background-color:#0c2b5b;
+    font-size: 11px;
+    text-align: right;
+    color: #FFFFFF;
+    line-height: 18px;
+}
+
+.fldset
+{
+    border-color: #012e5b;
+}
+
+
+.txtbox1  
+{
+    width: 170px;
+    border: 1px solid #999999;
+    border-radius: 3px;
+    height: 18px;
+}
+
+.error
+{
+    color: #ff3333;
+}
+
+fieldset
+{
+    border: 1px solid gainsboro;
+    border-radius: 7px;
+}
+
+sup
+{
+    color: red;
+    font-size: 100%;
+}
+
+/*this is for browser scroll bar always appearing*/
+html {
+       overflow-y: scroll;
+}
+/*end*/
+
+.btn
+{
+    height: 25px;
+    width: 65px;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid #4297D7;
+    background: url("images/ui-bg_gloss-wave_55_5c9ccc_500x100.png") repeat-x scroll 50% 50% #5C9CCC;
+    color: #FFF;
+    font-weight: bold;
+}
+
+ .innertable {
+                border-collapse: collapse;
+              
+            }
+
+       .innertable     td {
+            
+                 width:200px;
+                padding-top: .5em;
+                padding-bottom: .5em;
+                border-left: solid black 1px;
+                border-top:solid black 1px;
+                border-bottom:solid black 1px;
+                border-right:solid black 1px;
+
+            }
+        .innertable    tr, td {
+                padding: 0.25rem;
+                text-align: left;
+                /*border: 1px solid #ccc;*/
+            }
+            .innertable thead tr td{
+                background-color: #215d77;
+                color: #FFFFFF;
+                text-align: center;
+                
+            }
+
+         .innertable   tr:nth-child(odd) {
+                background: #eee;
+            }
+
+            .innertable tr:nth-child(even) {
+                background: #ccc;
+            }
